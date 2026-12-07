@@ -1,0 +1,4 @@
+# Codex: only run this skill when asked ($self-documented-code), never on its own.
+# Adapted from https://github.com/marekkirejczyk/skills (MIT).
+policy:
+  allow_implicit_invocation: false
