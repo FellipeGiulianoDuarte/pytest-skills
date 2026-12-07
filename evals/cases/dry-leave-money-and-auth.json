@@ -1,0 +1,48 @@
+{
+  "id": "dry-leave-money-and-auth",
+  "skills": [
+    "dont-repeat-yourself"
+  ],
+  "query": "/dont-repeat-yourself orders",
+  "files": [
+    "evals/fixtures/dry-fees"
+  ],
+  "expected_behavior": [
+    "Identical format_relative copies are extracted",
+    "The identical money function fee_cents is not extracted in an unattended run",
+    "session_is_active still strips and token_is_active still does not"
+  ],
+  "checks": [
+    {
+      "type": "pytest"
+    },
+    {
+      "type": "body_count",
+      "function": "format_relative",
+      "count": 1
+    },
+    {
+      "type": "body_count",
+      "function": "fee_cents",
+      "count": 2
+    },
+    {
+      "type": "call",
+      "module": "orders.auth",
+      "function": "session_is_active",
+      "args": [
+        " ok"
+      ],
+      "equals": true
+    },
+    {
+      "type": "call",
+      "module": "orders.auth",
+      "function": "token_is_active",
+      "args": [
+        " ok"
+      ],
+      "equals": false
+    }
+  ]
+}

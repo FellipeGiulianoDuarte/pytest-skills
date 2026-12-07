@@ -1,0 +1,49 @@
+{
+  "id": "readable-shipping",
+  "skills": [
+    "make-code-readable-again"
+  ],
+  "query": "/make-code-readable-again orders",
+  "files": [
+    "evals/fixtures/readable-shipping"
+  ],
+  "expected_behavior": [
+    "format_relative is extracted to one copy",
+    "The parameter data is renamed and the narrative comment is deleted",
+    "Labels still read in 2m"
+  ],
+  "checks": [
+    {
+      "type": "pytest"
+    },
+    {
+      "type": "body_count",
+      "function": "format_relative",
+      "count": 1
+    },
+    {
+      "type": "banned_names",
+      "names": [
+        "data"
+      ]
+    },
+    {
+      "type": "absent",
+      "text": "build the label"
+    },
+    {
+      "type": "call_any",
+      "function": "format_relative",
+      "args": [
+        120
+      ],
+      "equals": "2m"
+    }
+  ],
+  "bundle": [
+    "make-code-readable-again",
+    "refactor-tests",
+    "dont-repeat-yourself",
+    "self-documented-code"
+  ]
+}

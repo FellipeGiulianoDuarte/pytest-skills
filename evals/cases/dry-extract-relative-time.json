@@ -1,0 +1,41 @@
+{
+  "id": "dry-extract-relative-time",
+  "skills": [
+    "dont-repeat-yourself"
+  ],
+  "query": "/dont-repeat-yourself orders",
+  "files": [
+    "evals/fixtures/dry-relative"
+  ],
+  "expected_behavior": [
+    "The two identical format_relative copies become one",
+    "30 seconds still formats as 30s and 120 as 2m",
+    "The suite passes"
+  ],
+  "checks": [
+    {
+      "type": "pytest"
+    },
+    {
+      "type": "body_count",
+      "function": "format_relative",
+      "count": 1
+    },
+    {
+      "type": "call_any",
+      "function": "format_relative",
+      "args": [
+        30
+      ],
+      "equals": "30s"
+    },
+    {
+      "type": "call_any",
+      "function": "format_relative",
+      "args": [
+        120
+      ],
+      "equals": "2m"
+    }
+  ]
+}

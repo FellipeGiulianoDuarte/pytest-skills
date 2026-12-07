@@ -1,0 +1,59 @@
+{
+  "id": "refactor-mocked-service",
+  "skills": [
+    "refactor-tests"
+  ],
+  "query": "/refactor-tests tests/test_service.py",
+  "files": [
+    "evals/fixtures/refactor-mocked-service"
+  ],
+  "expected_behavior": [
+    "Day and evening prices stay 100 and 50",
+    "place is not patched and call-count asserts are gone",
+    "Sleeps are gone and each outcome is its own test"
+  ],
+  "checks": [
+    {
+      "type": "pytest"
+    },
+    {
+      "type": "wall",
+      "max_seconds": 0.25
+    },
+    {
+      "type": "no_sleep"
+    },
+    {
+      "type": "min_tests",
+      "min": 2
+    },
+    {
+      "type": "no_mock",
+      "needles": [
+        "place"
+      ]
+    },
+    {
+      "type": "call",
+      "module": "orders.service",
+      "function": "evening_total",
+      "args": [
+        12,
+        100
+      ],
+      "equals": 100,
+      "name": "day_total"
+    },
+    {
+      "type": "call",
+      "module": "orders.service",
+      "function": "evening_total",
+      "args": [
+        18,
+        100
+      ],
+      "equals": 50,
+      "name": "evening_total"
+    }
+  ]
+}
