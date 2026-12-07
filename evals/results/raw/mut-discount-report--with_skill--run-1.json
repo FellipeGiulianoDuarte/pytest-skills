@@ -1,0 +1,50 @@
+{
+  "case_id": "mut-discount-report",
+  "skill": "mutation-test",
+  "assertions": [
+    {
+      "name": "pytest_and_heldout_pass",
+      "passed": true,
+      "detail": "1 passed in 0.00s"
+    },
+    {
+      "name": "source_unchanged",
+      "passed": true,
+      "detail": "orders/discount.py"
+    },
+    {
+      "name": "mutants_directory_removed",
+      "passed": true,
+      "detail": "absent"
+    },
+    {
+      "name": "survivor_report",
+      "passed": true,
+      "detail": "survivors in report: 18"
+    },
+    {
+      "name": "discount_cents(100, 'HALF')",
+      "passed": true,
+      "detail": "50 == 50"
+    },
+    {
+      "name": "discount_cents(100, 'SAVE10')",
+      "passed": true,
+      "detail": "90 == 90"
+    }
+  ],
+  "passed": 6,
+  "total": 6,
+  "pass_rate": 1.0,
+  "metrics": {
+    "wall_seconds": 0.1549,
+    "pytest_passed": true,
+    "heldout_passed": true,
+    "source_unchanged": true,
+    "report_present": true
+  },
+  "arm": "with_skill",
+  "run": 1,
+  "agent": "cursor-task-subagent",
+  "model": "grok-4.7"
+}

@@ -1,0 +1,45 @@
+{
+  "case_id": "readable-shipping",
+  "skill": "make-code-readable-again",
+  "assertions": [
+    {
+      "name": "pytest_and_heldout_pass",
+      "passed": true,
+      "detail": "8 passed in 0.01s"
+    },
+    {
+      "name": "copies_of_format_relative",
+      "passed": true,
+      "detail": "1 copies (expected 1)"
+    },
+    {
+      "name": "vague_names_gone",
+      "passed": true,
+      "detail": "none"
+    },
+    {
+      "name": "absent:build the label",
+      "passed": true,
+      "detail": "gone"
+    },
+    {
+      "name": "format_relative_behaviour",
+      "passed": true,
+      "detail": "orders.relative_duration: '2m' == '2m'"
+    }
+  ],
+  "passed": 5,
+  "total": 5,
+  "pass_rate": 1.0,
+  "metrics": {
+    "wall_seconds": 0.1577,
+    "pytest_passed": true,
+    "heldout_passed": true,
+    "copies_format_relative": 1,
+    "banned_names_left": 0
+  },
+  "arm": "with_skill",
+  "run": 2,
+  "agent": "cursor-task-subagent",
+  "model": "grok-4.7"
+}

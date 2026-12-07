@@ -27,7 +27,7 @@ There is no upstream mutation skill. The scoped runner is `scripts/run_mutmut.py
 - [ ] Explicit module (or the modules a `pr` argument changed)
 - [ ] Overlay loaded, or the report says no overlay was found
 - [ ] Covering tests pass on unmutated code
-- [ ] `scripts/run_mutmut.py` ran, and `mutation-report.json` is the source of the report
+- [ ] `scripts/run_mutmut.py` ran, and `mutation-report.json` is still the file that script wrote
 - [ ] `mutants/` is gone and the module's bytes match the pre-run hash
 - [ ] Each survivor has its diff plus a suggested test or a reason it does not matter
 - [ ] Production code was not edited, except tests when `--write-tests` was passed
@@ -49,6 +49,8 @@ python <skill-dir>/scripts/run_mutmut.py <module.py> --tests <test_file.py> --ro
 ```
 
 Repeat `--tests` for every file that covers the module. Omit `--tests` only when the script can see the imports itself. The script writes `mutation-report.json`, restores the tree, and prints killed / survived / kill rate.
+
+Leave that file as the script wrote it. Do not replace it with a summary. Each mutant object has a `status` of `survived` or `killed`. A hand-written report fails the skill. With `--write-tests`, add tests and run the script again so the file on disk is the script's last output.
 
 If the project already has `[tool.mutmut]` scoped to this module, the script uses it. If that table points at a wider tree, the script exits 5 and you stop. Do not rewrite the table to force a run.
 

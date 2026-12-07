@@ -1,0 +1,43 @@
+{
+  "case_id": "sdc-glossary-term-is-the-name",
+  "skill": "self-documented-code",
+  "assertions": [
+    {
+      "name": "pytest_and_heldout_pass",
+      "passed": true,
+      "detail": "2 passed in 0.01s"
+    },
+    {
+      "name": "function_names",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "absent:add up the items",
+      "passed": true,
+      "detail": "gone"
+    },
+    {
+      "name": "glossary_updated",
+      "passed": true,
+      "detail": "all terms present"
+    },
+    {
+      "name": "invoice_total([{'cents': 40}, {'cents': 2}],)",
+      "passed": true,
+      "detail": "42 == 42"
+    }
+  ],
+  "passed": 5,
+  "total": 5,
+  "pass_rate": 1.0,
+  "metrics": {
+    "wall_seconds": 0.1545,
+    "pytest_passed": true,
+    "heldout_passed": true
+  },
+  "arm": "without_skill",
+  "run": 1,
+  "agent": "cursor-task-subagent",
+  "model": "grok-4.7"
+}

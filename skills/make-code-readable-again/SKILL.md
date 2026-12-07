@@ -33,7 +33,7 @@ These come from the three skills. They still hold when you are running all three
 
 - **Pin a bug. Do not fix it.** Passing test of today's behaviour, skipped test of the intended behaviour.
 - **Do not mock the unit under test.** One named test per case. Remove sleeps.
-- **Do not extract or unify high-stakes code** (money, auth, permissions, migrations, locking) and do not unify a behaviour difference. List those as questions at the end of the round.
+- **Do not extract or unify high-stakes code** (money, fees, tax, prices, auth, permissions, migrations, locking) and do not unify a behaviour difference. Identical copies of a fee or a tax stay duplicated in an unattended run. List those as questions at the end of the round. If a round deleted one of those copies, put it back.
 - **Extract identical, non-critical copies**, tests first. Remove pass-through wrappers.
 - **The glossary term is the name.** External contracts, including ugly serialized keys and environment variables, stay. Delete narrative comments. Keep why comments. Do not change assertion values.
 - **No push, no pull request.** One branch for the whole run, unpushed. Each skill's work is its own commits.

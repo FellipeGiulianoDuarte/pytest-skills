@@ -18,6 +18,7 @@ The **scope** is what the user names: the repository, a pull request or branch (
 These are the rules generic renaming gets wrong. Follow them even when a shorter edit looks cleaner.
 
 - **The glossary term is the name.** When the glossary already names a concept, that term is the identifier. Do not invent a longer synonym (`invoice_total_cents` when the entry says `invoice_total`).
+- **Do not rename a name that already meets the standard.** A public function that already says what it returns stays, even if another name sounds nicer. Rename `tmp`, `data`, and a concept whose glossary term is a different word. Leave the good name, and add that exact name to the glossary if it is missing. A taste rename that breaks an existing function name fails this skill.
 - **External contracts stay.** Serialized keys, public routes and fields, database tables and columns, event names, environment variables, config keys, CLI flags, published exports, and names a framework owns are reported and not renamed. An ugly key such as `usr_id` stays if something outside this process stores it. Overlay `never_rename` entries are extra names on top of that list, not a replacement. Historical identifiers the overlay says to leave are treated the same way.
 - **Comments narrate nothing.** Delete a comment that restates the code. Keep a comment that says why this and not the obvious alternative, or a fact the code cannot show.
 - **Assertion values stay.** Tests change only in names and comments. Expected values and control flow stay exactly as they are.

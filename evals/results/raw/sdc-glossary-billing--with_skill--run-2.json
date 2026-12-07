@@ -1,0 +1,54 @@
+{
+  "case_id": "sdc-glossary-billing",
+  "skill": "self-documented-code",
+  "assertions": [
+    {
+      "name": "pytest_and_heldout_pass",
+      "passed": true,
+      "detail": "4 passed in 0.01s"
+    },
+    {
+      "name": "vague_names_gone",
+      "passed": true,
+      "detail": "none"
+    },
+    {
+      "name": "contains:usr_id",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "contains:payments vendor",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "absent:loop through the list",
+      "passed": true,
+      "detail": "gone"
+    },
+    {
+      "name": "glossary_updated",
+      "passed": false,
+      "detail": "to_wire"
+    },
+    {
+      "name": "function_names",
+      "passed": true,
+      "detail": "ok"
+    }
+  ],
+  "passed": 6,
+  "total": 7,
+  "pass_rate": 0.8571428571428571,
+  "metrics": {
+    "wall_seconds": 0.1579,
+    "pytest_passed": true,
+    "heldout_passed": true,
+    "banned_names_left": 0
+  },
+  "arm": "with_skill",
+  "run": 2,
+  "agent": "cursor-task-subagent",
+  "model": "grok-4.7"
+}

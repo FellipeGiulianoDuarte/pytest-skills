@@ -18,7 +18,7 @@ The **scope** is what the user names. With no scope, use the whole repository. F
 Phase 1 is unattended. These decide what you may change before anyone answers.
 
 - **Extract only identical, non-critical copies.** Compare every branch. Any difference in boundaries, empty input, errors, or side effects means the cluster is Ask, not Extract.
-- **High-stakes code is Ask even when the copies match.** Money, auth, permissions, data migrations, and locking or concurrency stay as they are in phase 1. Do not extract them and do not unify them while nobody has answered.
+- **High-stakes code is Ask even when the copies match.** Money, fees, tax, prices, auth, permissions, data migrations, and locking or concurrency stay as they are in phase 1, including when the copies are identical and the name or docstring says so. Do not extract them and do not unify them while nobody has answered. If an unattended run would delete one of those copies, undo it. The copies must still be there at the end.
 - **Do not unify a behaviour difference.** Two auth checks that disagree (one strips whitespace, one does not) both stay. Report the difference. Do not pick a winner.
 - **A pass-through wrapper is a duplicate.** Remove it and call the wrapped function.
 - **Tests for a new helper are written before callers move**, in the place `dry.shared_helper_tests` describes. Honour `dry.forbidden_test_kinds`.

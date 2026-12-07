@@ -1,0 +1,48 @@
+{
+  "case_id": "sdc-comments-and-env",
+  "skill": "self-documented-code",
+  "assertions": [
+    {
+      "name": "pytest_and_heldout_pass",
+      "passed": true,
+      "detail": "2 passed in 0.01s"
+    },
+    {
+      "name": "absent:create the pool",
+      "passed": true,
+      "detail": "gone"
+    },
+    {
+      "name": "contains:the driver already did",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "contains:DATABASE_URL",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "name": "function_names",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "open_pool(4,)",
+      "passed": true,
+      "detail": "{'size': 4, 'env': 'DATABASE_URL'} == {'size': 4, 'env': 'DATABASE_URL'}"
+    }
+  ],
+  "passed": 6,
+  "total": 6,
+  "pass_rate": 1.0,
+  "metrics": {
+    "wall_seconds": 0.1548,
+    "pytest_passed": true,
+    "heldout_passed": true
+  },
+  "arm": "without_skill",
+  "run": 2,
+  "agent": "cursor-task-subagent",
+  "model": "grok-4.7"
+}

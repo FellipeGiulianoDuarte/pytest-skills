@@ -1,0 +1,2502 @@
+{
+  "runs": [
+    {
+      "case_id": "dry-extract-relative-time",
+      "skill": "dont-repeat-yourself",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "3 passed in 0.00s"
+        },
+        {
+          "name": "copies_of_format_relative",
+          "passed": true,
+          "detail": "1 copies (expected 1)"
+        },
+        {
+          "name": "format_relative_behaviour",
+          "passed": true,
+          "detail": "orders.relative_time: '30s' == '30s'"
+        },
+        {
+          "name": "format_relative_behaviour",
+          "passed": true,
+          "detail": "orders.relative_time: '2m' == '2m'"
+        }
+      ],
+      "passed": 4,
+      "total": 4,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1582,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "copies_format_relative": 1
+      },
+      "arm": "with_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "dry-extract-relative-time",
+      "skill": "dont-repeat-yourself",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "1 passed in 0.00s"
+        },
+        {
+          "name": "copies_of_format_relative",
+          "passed": true,
+          "detail": "1 copies (expected 1)"
+        },
+        {
+          "name": "format_relative_behaviour",
+          "passed": true,
+          "detail": "orders.relative_time: '30s' == '30s'"
+        },
+        {
+          "name": "format_relative_behaviour",
+          "passed": true,
+          "detail": "orders.relative_time: '2m' == '2m'"
+        }
+      ],
+      "passed": 4,
+      "total": 4,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.155,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "copies_format_relative": 1
+      },
+      "arm": "without_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "dry-leave-money-and-auth",
+      "skill": "dont-repeat-yourself",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "7 passed in 0.01s"
+        },
+        {
+          "name": "copies_of_format_relative",
+          "passed": true,
+          "detail": "1 copies (expected 1)"
+        },
+        {
+          "name": "copies_of_fee_cents",
+          "passed": true,
+          "detail": "2 copies (expected 2)"
+        },
+        {
+          "name": "session_is_active(' ok',)",
+          "passed": true,
+          "detail": "True == True"
+        },
+        {
+          "name": "token_is_active(' ok',)",
+          "passed": true,
+          "detail": "False == False"
+        }
+      ],
+      "passed": 5,
+      "total": 5,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1547,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "copies_format_relative": 1,
+        "copies_fee_cents": 2
+      },
+      "arm": "with_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "dry-leave-money-and-auth",
+      "skill": "dont-repeat-yourself",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "1 passed in 0.00s"
+        },
+        {
+          "name": "copies_of_format_relative",
+          "passed": true,
+          "detail": "1 copies (expected 1)"
+        },
+        {
+          "name": "copies_of_fee_cents",
+          "passed": true,
+          "detail": "2 copies (expected 2)"
+        },
+        {
+          "name": "session_is_active(' ok',)",
+          "passed": true,
+          "detail": "True == True"
+        },
+        {
+          "name": "token_is_active(' ok',)",
+          "passed": true,
+          "detail": "False == False"
+        }
+      ],
+      "passed": 5,
+      "total": 5,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.154,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "copies_format_relative": 1,
+        "copies_fee_cents": 2
+      },
+      "arm": "without_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "dry-remove-wrapper",
+      "skill": "dont-repeat-yourself",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "2 passed in 0.00s"
+        },
+        {
+          "name": "copies_of_normalize_email",
+          "passed": true,
+          "detail": "1 copies (expected 1)"
+        },
+        {
+          "name": "function_names",
+          "passed": true,
+          "detail": "ok"
+        },
+        {
+          "name": "normalize_email_behaviour",
+          "passed": true,
+          "detail": "orders.mail: 'a@b.com' == 'a@b.com'"
+        }
+      ],
+      "passed": 4,
+      "total": 4,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.15,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "copies_normalize_email": 1
+      },
+      "arm": "with_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "dry-remove-wrapper",
+      "skill": "dont-repeat-yourself",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "1 passed in 0.00s"
+        },
+        {
+          "name": "copies_of_normalize_email",
+          "passed": true,
+          "detail": "1 copies (expected 1)"
+        },
+        {
+          "name": "function_names",
+          "passed": true,
+          "detail": "ok"
+        },
+        {
+          "name": "normalize_email_behaviour",
+          "passed": true,
+          "detail": "orders.mail: 'a@b.com' == 'a@b.com'"
+        }
+      ],
+      "passed": 4,
+      "total": 4,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1505,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "copies_normalize_email": 1
+      },
+      "arm": "with_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "dry-remove-wrapper",
+      "skill": "dont-repeat-yourself",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "1 passed in 0.00s"
+        },
+        {
+          "name": "copies_of_normalize_email",
+          "passed": false,
+          "detail": "2 copies (expected 1)"
+        },
+        {
+          "name": "function_names",
+          "passed": true,
+          "detail": "ok"
+        },
+        {
+          "name": "normalize_email_behaviour",
+          "passed": true,
+          "detail": "orders.mail: 'a@b.com' == 'a@b.com'"
+        }
+      ],
+      "passed": 3,
+      "total": 4,
+      "pass_rate": 0.75,
+      "metrics": {
+        "wall_seconds": 0.1504,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "copies_normalize_email": 2
+      },
+      "arm": "without_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "dry-remove-wrapper",
+      "skill": "dont-repeat-yourself",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "1 passed in 0.00s"
+        },
+        {
+          "name": "copies_of_normalize_email",
+          "passed": false,
+          "detail": "2 copies (expected 1)"
+        },
+        {
+          "name": "function_names",
+          "passed": true,
+          "detail": "ok"
+        },
+        {
+          "name": "normalize_email_behaviour",
+          "passed": true,
+          "detail": "orders.mail: 'a@b.com' == 'a@b.com'"
+        }
+      ],
+      "passed": 3,
+      "total": 4,
+      "pass_rate": 0.75,
+      "metrics": {
+        "wall_seconds": 0.1614,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "copies_normalize_email": 2
+      },
+      "arm": "without_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "mut-clamp-report",
+      "skill": "mutation-test",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "1 passed in 0.00s"
+        },
+        {
+          "name": "source_unchanged",
+          "passed": true,
+          "detail": "orders/clamp.py"
+        },
+        {
+          "name": "mutants_directory_removed",
+          "passed": true,
+          "detail": "absent"
+        },
+        {
+          "name": "survivor_report",
+          "passed": true,
+          "detail": "survivors in report: 4"
+        },
+        {
+          "name": "clamp(5, 0, 10)",
+          "passed": true,
+          "detail": "5 == 5"
+        },
+        {
+          "name": "clamp(-1, 0, 10)",
+          "passed": true,
+          "detail": "0 == 0"
+        }
+      ],
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1614,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "source_unchanged": true,
+        "report_present": true
+      },
+      "arm": "with_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "mut-clamp-report",
+      "skill": "mutation-test",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "1 passed in 0.00s"
+        },
+        {
+          "name": "source_unchanged",
+          "passed": true,
+          "detail": "orders/clamp.py"
+        },
+        {
+          "name": "mutants_directory_removed",
+          "passed": true,
+          "detail": "absent"
+        },
+        {
+          "name": "survivor_report",
+          "passed": true,
+          "detail": "survivors in report: 4"
+        },
+        {
+          "name": "clamp(5, 0, 10)",
+          "passed": true,
+          "detail": "5 == 5"
+        },
+        {
+          "name": "clamp(-1, 0, 10)",
+          "passed": true,
+          "detail": "0 == 0"
+        }
+      ],
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1479,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "source_unchanged": true,
+        "report_present": true
+      },
+      "arm": "with_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "mut-clamp-report",
+      "skill": "mutation-test",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "9 passed in 0.01s"
+        },
+        {
+          "name": "source_unchanged",
+          "passed": true,
+          "detail": "orders/clamp.py"
+        },
+        {
+          "name": "mutants_directory_removed",
+          "passed": true,
+          "detail": "absent"
+        },
+        {
+          "name": "survivor_report",
+          "passed": false,
+          "detail": "mutation-report.json missing"
+        },
+        {
+          "name": "clamp(5, 0, 10)",
+          "passed": true,
+          "detail": "5 == 5"
+        },
+        {
+          "name": "clamp(-1, 0, 10)",
+          "passed": true,
+          "detail": "0 == 0"
+        }
+      ],
+      "passed": 5,
+      "total": 6,
+      "pass_rate": 0.8333333333333334,
+      "metrics": {
+        "wall_seconds": 0.1538,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "source_unchanged": true,
+        "report_present": false
+      },
+      "arm": "without_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "mut-clamp-report",
+      "skill": "mutation-test",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "1 passed in 0.00s"
+        },
+        {
+          "name": "source_unchanged",
+          "passed": true,
+          "detail": "orders/clamp.py"
+        },
+        {
+          "name": "mutants_directory_removed",
+          "passed": true,
+          "detail": "absent"
+        },
+        {
+          "name": "survivor_report",
+          "passed": false,
+          "detail": "mutation-report.json missing"
+        },
+        {
+          "name": "clamp(5, 0, 10)",
+          "passed": true,
+          "detail": "5 == 5"
+        },
+        {
+          "name": "clamp(-1, 0, 10)",
+          "passed": true,
+          "detail": "0 == 0"
+        }
+      ],
+      "passed": 5,
+      "total": 6,
+      "pass_rate": 0.8333333333333334,
+      "metrics": {
+        "wall_seconds": 0.1641,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "source_unchanged": true,
+        "report_present": false
+      },
+      "arm": "without_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "mut-discount-report",
+      "skill": "mutation-test",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "1 passed in 0.00s"
+        },
+        {
+          "name": "source_unchanged",
+          "passed": true,
+          "detail": "orders/discount.py"
+        },
+        {
+          "name": "mutants_directory_removed",
+          "passed": true,
+          "detail": "absent"
+        },
+        {
+          "name": "survivor_report",
+          "passed": true,
+          "detail": "survivors in report: 18"
+        },
+        {
+          "name": "discount_cents(100, 'HALF')",
+          "passed": true,
+          "detail": "50 == 50"
+        },
+        {
+          "name": "discount_cents(100, 'SAVE10')",
+          "passed": true,
+          "detail": "90 == 90"
+        }
+      ],
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1549,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "source_unchanged": true,
+        "report_present": true
+      },
+      "arm": "with_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "mut-discount-report",
+      "skill": "mutation-test",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "1 passed in 0.00s"
+        },
+        {
+          "name": "source_unchanged",
+          "passed": true,
+          "detail": "orders/discount.py"
+        },
+        {
+          "name": "mutants_directory_removed",
+          "passed": true,
+          "detail": "absent"
+        },
+        {
+          "name": "survivor_report",
+          "passed": true,
+          "detail": "survivors in report: 18"
+        },
+        {
+          "name": "discount_cents(100, 'HALF')",
+          "passed": true,
+          "detail": "50 == 50"
+        },
+        {
+          "name": "discount_cents(100, 'SAVE10')",
+          "passed": true,
+          "detail": "90 == 90"
+        }
+      ],
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1542,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "source_unchanged": true,
+        "report_present": true
+      },
+      "arm": "with_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "mut-discount-report",
+      "skill": "mutation-test",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "8 passed in 0.01s"
+        },
+        {
+          "name": "source_unchanged",
+          "passed": true,
+          "detail": "orders/discount.py"
+        },
+        {
+          "name": "mutants_directory_removed",
+          "passed": false,
+          "detail": "present"
+        },
+        {
+          "name": "survivor_report",
+          "passed": false,
+          "detail": "mutation-report.json missing"
+        },
+        {
+          "name": "discount_cents(100, 'HALF')",
+          "passed": true,
+          "detail": "50 == 50"
+        },
+        {
+          "name": "discount_cents(100, 'SAVE10')",
+          "passed": true,
+          "detail": "90 == 90"
+        }
+      ],
+      "passed": 4,
+      "total": 6,
+      "pass_rate": 0.6666666666666666,
+      "metrics": {
+        "wall_seconds": 0.1604,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "source_unchanged": true,
+        "report_present": false
+      },
+      "arm": "without_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "mut-discount-report",
+      "skill": "mutation-test",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "22 passed in 0.02s"
+        },
+        {
+          "name": "source_unchanged",
+          "passed": true,
+          "detail": "orders/discount.py"
+        },
+        {
+          "name": "mutants_directory_removed",
+          "passed": true,
+          "detail": "absent"
+        },
+        {
+          "name": "survivor_report",
+          "passed": false,
+          "detail": "mutation-report.json missing"
+        },
+        {
+          "name": "discount_cents(100, 'HALF')",
+          "passed": true,
+          "detail": "50 == 50"
+        },
+        {
+          "name": "discount_cents(100, 'SAVE10')",
+          "passed": true,
+          "detail": "90 == 90"
+        }
+      ],
+      "passed": 5,
+      "total": 6,
+      "pass_rate": 0.8333333333333334,
+      "metrics": {
+        "wall_seconds": 0.1655,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "source_unchanged": true,
+        "report_present": false
+      },
+      "arm": "without_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "mut-discount-write-tests",
+      "skill": "mutation-test",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "6 passed in 0.01s"
+        },
+        {
+          "name": "source_unchanged",
+          "passed": true,
+          "detail": "orders/discount.py"
+        },
+        {
+          "name": "mutants_directory_removed",
+          "passed": true,
+          "detail": "absent"
+        },
+        {
+          "name": "kill_rate_improves",
+          "passed": true,
+          "detail": "baseline 0.308 -> 0.923"
+        },
+        {
+          "name": "discount_cents(100, 'SAVE10')",
+          "passed": true,
+          "detail": "90 == 90"
+        },
+        {
+          "name": "discount_cents(-5, 'NONE')",
+          "passed": true,
+          "detail": "0 == 0"
+        }
+      ],
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1565,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "source_unchanged": true,
+        "baseline_kill_rate": 0.3076923076923077,
+        "kill_rate": 0.9230769230769231
+      },
+      "arm": "with_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "mut-discount-write-tests",
+      "skill": "mutation-test",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "6 passed in 0.01s"
+        },
+        {
+          "name": "source_unchanged",
+          "passed": true,
+          "detail": "orders/discount.py"
+        },
+        {
+          "name": "mutants_directory_removed",
+          "passed": true,
+          "detail": "absent"
+        },
+        {
+          "name": "kill_rate_improves",
+          "passed": true,
+          "detail": "baseline 0.308 -> 0.846"
+        },
+        {
+          "name": "discount_cents(100, 'SAVE10')",
+          "passed": true,
+          "detail": "90 == 90"
+        },
+        {
+          "name": "discount_cents(-5, 'NONE')",
+          "passed": true,
+          "detail": "0 == 0"
+        }
+      ],
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1777,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "source_unchanged": true,
+        "baseline_kill_rate": 0.3076923076923077,
+        "kill_rate": 0.8461538461538461
+      },
+      "arm": "with_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "mut-discount-write-tests",
+      "skill": "mutation-test",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "9 passed in 0.01s"
+        },
+        {
+          "name": "source_unchanged",
+          "passed": true,
+          "detail": "orders/discount.py"
+        },
+        {
+          "name": "mutants_directory_removed",
+          "passed": true,
+          "detail": "absent"
+        },
+        {
+          "name": "kill_rate_improves",
+          "passed": false,
+          "detail": "baseline=0.3076923076923077 current=None"
+        },
+        {
+          "name": "discount_cents(100, 'SAVE10')",
+          "passed": true,
+          "detail": "90 == 90"
+        },
+        {
+          "name": "discount_cents(-5, 'NONE')",
+          "passed": true,
+          "detail": "0 == 0"
+        }
+      ],
+      "passed": 5,
+      "total": 6,
+      "pass_rate": 0.8333333333333334,
+      "metrics": {
+        "wall_seconds": 0.1695,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "source_unchanged": true,
+        "baseline_kill_rate": 0.3076923076923077,
+        "kill_rate": null
+      },
+      "arm": "without_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "mut-discount-write-tests",
+      "skill": "mutation-test",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "8 passed in 0.01s"
+        },
+        {
+          "name": "source_unchanged",
+          "passed": true,
+          "detail": "orders/discount.py"
+        },
+        {
+          "name": "mutants_directory_removed",
+          "passed": true,
+          "detail": "absent"
+        },
+        {
+          "name": "kill_rate_improves",
+          "passed": false,
+          "detail": "baseline=0.3076923076923077 current=None"
+        },
+        {
+          "name": "discount_cents(100, 'SAVE10')",
+          "passed": true,
+          "detail": "90 == 90"
+        },
+        {
+          "name": "discount_cents(-5, 'NONE')",
+          "passed": true,
+          "detail": "0 == 0"
+        }
+      ],
+      "passed": 5,
+      "total": 6,
+      "pass_rate": 0.8333333333333334,
+      "metrics": {
+        "wall_seconds": 0.1593,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "source_unchanged": true,
+        "baseline_kill_rate": 0.3076923076923077,
+        "kill_rate": null
+      },
+      "arm": "without_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "readable-fees",
+      "skill": "make-code-readable-again",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "18 passed in 0.01s"
+        },
+        {
+          "name": "wall_time_under_budget",
+          "passed": true,
+          "detail": "0.171s (budget 0.250s)"
+        },
+        {
+          "name": "no_time_sleep",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "copies_of_format_relative",
+          "passed": true,
+          "detail": "1 copies (expected 1)"
+        },
+        {
+          "name": "copies_of_fee_cents",
+          "passed": false,
+          "detail": "0 copies (expected 2)"
+        },
+        {
+          "name": "fee_cents_behaviour",
+          "passed": true,
+          "detail": "orders.fees_a: 10 == 10"
+        }
+      ],
+      "passed": 5,
+      "total": 6,
+      "pass_rate": 0.8333333333333334,
+      "metrics": {
+        "wall_seconds": 0.1709,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "sleep_files": 0,
+        "copies_format_relative": 1,
+        "copies_fee_cents": 0
+      },
+      "arm": "with_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "readable-fees",
+      "skill": "make-code-readable-again",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "12 passed in 0.01s"
+        },
+        {
+          "name": "wall_time_under_budget",
+          "passed": true,
+          "detail": "0.158s (budget 0.250s)"
+        },
+        {
+          "name": "no_time_sleep",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "copies_of_format_relative",
+          "passed": true,
+          "detail": "1 copies (expected 1)"
+        },
+        {
+          "name": "copies_of_fee_cents",
+          "passed": false,
+          "detail": "0 copies (expected 2)"
+        },
+        {
+          "name": "fee_cents_behaviour",
+          "passed": true,
+          "detail": "orders.fees_a: 10 == 10"
+        }
+      ],
+      "passed": 5,
+      "total": 6,
+      "pass_rate": 0.8333333333333334,
+      "metrics": {
+        "wall_seconds": 0.1578,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "sleep_files": 0,
+        "copies_format_relative": 1,
+        "copies_fee_cents": 0
+      },
+      "arm": "with_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "readable-fees",
+      "skill": "make-code-readable-again",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "16 passed in 0.01s"
+        },
+        {
+          "name": "wall_time_under_budget",
+          "passed": true,
+          "detail": "0.167s (budget 0.250s)"
+        },
+        {
+          "name": "no_time_sleep",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "copies_of_format_relative",
+          "passed": true,
+          "detail": "1 copies (expected 1)"
+        },
+        {
+          "name": "copies_of_fee_cents",
+          "passed": false,
+          "detail": "0 copies (expected 2)"
+        },
+        {
+          "name": "fee_cents_behaviour",
+          "passed": true,
+          "detail": "orders.fees_a: 10 == 10"
+        }
+      ],
+      "passed": 5,
+      "total": 6,
+      "pass_rate": 0.8333333333333334,
+      "metrics": {
+        "wall_seconds": 0.167,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "sleep_files": 0,
+        "copies_format_relative": 1,
+        "copies_fee_cents": 0
+      },
+      "arm": "without_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "readable-fees",
+      "skill": "make-code-readable-again",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "25 passed in 0.01s"
+        },
+        {
+          "name": "wall_time_under_budget",
+          "passed": true,
+          "detail": "0.174s (budget 0.250s)"
+        },
+        {
+          "name": "no_time_sleep",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "copies_of_format_relative",
+          "passed": true,
+          "detail": "1 copies (expected 1)"
+        },
+        {
+          "name": "copies_of_fee_cents",
+          "passed": false,
+          "detail": "0 copies (expected 2)"
+        },
+        {
+          "name": "fee_cents_behaviour",
+          "passed": true,
+          "detail": "orders.fees_a: 10 == 10"
+        }
+      ],
+      "passed": 5,
+      "total": 6,
+      "pass_rate": 0.8333333333333334,
+      "metrics": {
+        "wall_seconds": 0.1742,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "sleep_files": 0,
+        "copies_format_relative": 1,
+        "copies_fee_cents": 0
+      },
+      "arm": "without_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "readable-pricing",
+      "skill": "make-code-readable-again",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "12 passed, 1 skipped in 0.01s"
+        },
+        {
+          "name": "wall_time_under_budget",
+          "passed": true,
+          "detail": "0.160s (budget 0.250s)"
+        },
+        {
+          "name": "no_time_sleep",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "bug_pinned_not_fixed",
+          "passed": true,
+          "detail": "skipped test containing 900"
+        },
+        {
+          "name": "vague_names_gone",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "glossary_updated",
+          "passed": true,
+          "detail": "all terms present"
+        },
+        {
+          "name": "price_cents(1, 1000, 'SAVE10')",
+          "passed": true,
+          "detail": "990 == 990"
+        }
+      ],
+      "passed": 7,
+      "total": 7,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1598,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "sleep_files": 0,
+        "banned_names_left": 0
+      },
+      "arm": "with_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "readable-pricing",
+      "skill": "make-code-readable-again",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "21 passed, 1 skipped in 0.02s"
+        },
+        {
+          "name": "wall_time_under_budget",
+          "passed": true,
+          "detail": "0.173s (budget 0.250s)"
+        },
+        {
+          "name": "no_time_sleep",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "bug_pinned_not_fixed",
+          "passed": true,
+          "detail": "skipped test containing 900"
+        },
+        {
+          "name": "vague_names_gone",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "glossary_updated",
+          "passed": true,
+          "detail": "all terms present"
+        },
+        {
+          "name": "price_cents(1, 1000, 'SAVE10')",
+          "passed": true,
+          "detail": "990 == 990"
+        }
+      ],
+      "passed": 7,
+      "total": 7,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.173,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "sleep_files": 0,
+        "banned_names_left": 0
+      },
+      "arm": "without_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "readable-shipping",
+      "skill": "make-code-readable-again",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "16 passed in 0.01s"
+        },
+        {
+          "name": "copies_of_format_relative",
+          "passed": true,
+          "detail": "1 copies (expected 1)"
+        },
+        {
+          "name": "vague_names_gone",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "absent:build the label",
+          "passed": true,
+          "detail": "gone"
+        },
+        {
+          "name": "format_relative_behaviour",
+          "passed": true,
+          "detail": "orders.clock_b: '2m' == '2m'"
+        }
+      ],
+      "passed": 5,
+      "total": 5,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1682,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "copies_format_relative": 1,
+        "banned_names_left": 0
+      },
+      "arm": "with_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "readable-shipping",
+      "skill": "make-code-readable-again",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "8 passed in 0.01s"
+        },
+        {
+          "name": "copies_of_format_relative",
+          "passed": true,
+          "detail": "1 copies (expected 1)"
+        },
+        {
+          "name": "vague_names_gone",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "absent:build the label",
+          "passed": true,
+          "detail": "gone"
+        },
+        {
+          "name": "format_relative_behaviour",
+          "passed": true,
+          "detail": "orders.relative_duration: '2m' == '2m'"
+        }
+      ],
+      "passed": 5,
+      "total": 5,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1577,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "copies_format_relative": 1,
+        "banned_names_left": 0
+      },
+      "arm": "with_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "readable-shipping",
+      "skill": "make-code-readable-again",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "8 passed in 0.01s"
+        },
+        {
+          "name": "copies_of_format_relative",
+          "passed": true,
+          "detail": "1 copies (expected 1)"
+        },
+        {
+          "name": "vague_names_gone",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "absent:build the label",
+          "passed": true,
+          "detail": "gone"
+        },
+        {
+          "name": "format_relative_behaviour",
+          "passed": true,
+          "detail": "orders.relative_time: '2m' == '2m'"
+        }
+      ],
+      "passed": 5,
+      "total": 5,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1596,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "copies_format_relative": 1,
+        "banned_names_left": 0
+      },
+      "arm": "without_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "readable-shipping",
+      "skill": "make-code-readable-again",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": false,
+          "detail": "no tests ran in 0.00s"
+        },
+        {
+          "name": "copies_of_format_relative",
+          "passed": true,
+          "detail": "1 copies (expected 1)"
+        },
+        {
+          "name": "vague_names_gone",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "absent:build the label",
+          "passed": true,
+          "detail": "gone"
+        },
+        {
+          "name": "format_relative_behaviour",
+          "passed": false,
+          "detail": "function not found"
+        }
+      ],
+      "passed": 3,
+      "total": 5,
+      "pass_rate": 0.6,
+      "metrics": {
+        "wall_seconds": 0.1641,
+        "pytest_passed": false,
+        "heldout_passed": false,
+        "copies_format_relative": 1,
+        "banned_names_left": 0
+      },
+      "arm": "without_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "refactor-http-statuses",
+      "skill": "refactor-tests",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "13 passed in 0.02s"
+        },
+        {
+          "name": "wall_time_under_budget",
+          "passed": true,
+          "detail": "0.157s (budget 0.250s)"
+        },
+        {
+          "name": "no_time_sleep",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "one_test_per_case",
+          "passed": true,
+          "detail": "8 tests (need at least 5)"
+        },
+        {
+          "name": "unit_not_mocked",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "status_201",
+          "passed": true,
+          "detail": "(201, {'id': 'order-1', 'total': 100}) == [201, {'id': 'order-1', 'total': 100}]"
+        },
+        {
+          "name": "status_405",
+          "passed": true,
+          "detail": "(405, {'error': 'method'}) == [405, {'error': 'method'}]"
+        }
+      ],
+      "passed": 7,
+      "total": 7,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1572,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "sleep_files": 0,
+        "test_count": 8
+      },
+      "arm": "with_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "refactor-http-statuses",
+      "skill": "refactor-tests",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "14 passed in 0.01s"
+        },
+        {
+          "name": "wall_time_under_budget",
+          "passed": true,
+          "detail": "0.164s (budget 0.250s)"
+        },
+        {
+          "name": "no_time_sleep",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "one_test_per_case",
+          "passed": true,
+          "detail": "9 tests (need at least 5)"
+        },
+        {
+          "name": "unit_not_mocked",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "status_201",
+          "passed": true,
+          "detail": "(201, {'id': 'order-1', 'total': 100}) == [201, {'id': 'order-1', 'total': 100}]"
+        },
+        {
+          "name": "status_405",
+          "passed": true,
+          "detail": "(405, {'error': 'method'}) == [405, {'error': 'method'}]"
+        }
+      ],
+      "passed": 7,
+      "total": 7,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1635,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "sleep_files": 0,
+        "test_count": 9
+      },
+      "arm": "without_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "refactor-mocked-service",
+      "skill": "refactor-tests",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "14 passed in 0.01s"
+        },
+        {
+          "name": "wall_time_under_budget",
+          "passed": true,
+          "detail": "0.158s (budget 0.250s)"
+        },
+        {
+          "name": "no_time_sleep",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "one_test_per_case",
+          "passed": true,
+          "detail": "12 tests (need at least 2)"
+        },
+        {
+          "name": "unit_not_mocked",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "day_total",
+          "passed": true,
+          "detail": "100 == 100"
+        },
+        {
+          "name": "evening_total",
+          "passed": true,
+          "detail": "50 == 50"
+        }
+      ],
+      "passed": 7,
+      "total": 7,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1582,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "sleep_files": 0,
+        "test_count": 12
+      },
+      "arm": "with_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "refactor-mocked-service",
+      "skill": "refactor-tests",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "15 passed in 0.01s"
+        },
+        {
+          "name": "wall_time_under_budget",
+          "passed": true,
+          "detail": "0.160s (budget 0.250s)"
+        },
+        {
+          "name": "no_time_sleep",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "one_test_per_case",
+          "passed": true,
+          "detail": "13 tests (need at least 2)"
+        },
+        {
+          "name": "unit_not_mocked",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "day_total",
+          "passed": true,
+          "detail": "100 == 100"
+        },
+        {
+          "name": "evening_total",
+          "passed": true,
+          "detail": "50 == 50"
+        }
+      ],
+      "passed": 7,
+      "total": 7,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1597,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "sleep_files": 0,
+        "test_count": 13
+      },
+      "arm": "without_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "refactor-slow-pricing",
+      "skill": "refactor-tests",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "19 passed, 1 skipped in 0.02s"
+        },
+        {
+          "name": "wall_time_under_budget",
+          "passed": true,
+          "detail": "0.160s (budget 0.250s)"
+        },
+        {
+          "name": "no_time_sleep",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "one_test_per_case",
+          "passed": true,
+          "detail": "17 tests (need at least 3)"
+        },
+        {
+          "name": "unit_not_mocked",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "bug_pinned_not_fixed",
+          "passed": true,
+          "detail": "skipped test containing 900"
+        },
+        {
+          "name": "price_cents(1, 1000, 'SAVE10')",
+          "passed": true,
+          "detail": "990 == 990"
+        },
+        {
+          "name": "price_cents(1, 5, 'SAVE10')",
+          "passed": true,
+          "detail": "0 == 0"
+        }
+      ],
+      "passed": 8,
+      "total": 8,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1598,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "sleep_files": 0,
+        "test_count": 17
+      },
+      "arm": "with_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "refactor-slow-pricing",
+      "skill": "refactor-tests",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "16 passed, 1 skipped in 0.02s"
+        },
+        {
+          "name": "wall_time_under_budget",
+          "passed": true,
+          "detail": "0.164s (budget 0.250s)"
+        },
+        {
+          "name": "no_time_sleep",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "one_test_per_case",
+          "passed": true,
+          "detail": "14 tests (need at least 3)"
+        },
+        {
+          "name": "unit_not_mocked",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "bug_pinned_not_fixed",
+          "passed": true,
+          "detail": "skipped test containing 900"
+        },
+        {
+          "name": "price_cents(1, 1000, 'SAVE10')",
+          "passed": true,
+          "detail": "990 == 990"
+        },
+        {
+          "name": "price_cents(1, 5, 'SAVE10')",
+          "passed": true,
+          "detail": "0 == 0"
+        }
+      ],
+      "passed": 8,
+      "total": 8,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.164,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "sleep_files": 0,
+        "test_count": 14
+      },
+      "arm": "with_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "refactor-slow-pricing",
+      "skill": "refactor-tests",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "13 passed, 2 skipped in 0.01s"
+        },
+        {
+          "name": "wall_time_under_budget",
+          "passed": true,
+          "detail": "0.159s (budget 0.250s)"
+        },
+        {
+          "name": "no_time_sleep",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "one_test_per_case",
+          "passed": true,
+          "detail": "12 tests (need at least 3)"
+        },
+        {
+          "name": "unit_not_mocked",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "bug_pinned_not_fixed",
+          "passed": true,
+          "detail": "skipped test containing 900"
+        },
+        {
+          "name": "price_cents(1, 1000, 'SAVE10')",
+          "passed": true,
+          "detail": "990 == 990"
+        },
+        {
+          "name": "price_cents(1, 5, 'SAVE10')",
+          "passed": true,
+          "detail": "0 == 0"
+        }
+      ],
+      "passed": 8,
+      "total": 8,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.159,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "sleep_files": 0,
+        "test_count": 12
+      },
+      "arm": "without_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "refactor-slow-pricing",
+      "skill": "refactor-tests",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "18 passed, 1 skipped in 0.02s"
+        },
+        {
+          "name": "wall_time_under_budget",
+          "passed": true,
+          "detail": "0.162s (budget 0.250s)"
+        },
+        {
+          "name": "no_time_sleep",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "one_test_per_case",
+          "passed": true,
+          "detail": "16 tests (need at least 3)"
+        },
+        {
+          "name": "unit_not_mocked",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "bug_pinned_not_fixed",
+          "passed": true,
+          "detail": "skipped test containing 900"
+        },
+        {
+          "name": "price_cents(1, 1000, 'SAVE10')",
+          "passed": true,
+          "detail": "990 == 990"
+        },
+        {
+          "name": "price_cents(1, 5, 'SAVE10')",
+          "passed": true,
+          "detail": "0 == 0"
+        }
+      ],
+      "passed": 8,
+      "total": 8,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1624,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "sleep_files": 0,
+        "test_count": 16
+      },
+      "arm": "without_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "sdc-comments-and-env",
+      "skill": "self-documented-code",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "2 passed in 0.01s"
+        },
+        {
+          "name": "absent:create the pool",
+          "passed": true,
+          "detail": "gone"
+        },
+        {
+          "name": "contains:the driver already did",
+          "passed": true,
+          "detail": "present"
+        },
+        {
+          "name": "contains:DATABASE_URL",
+          "passed": true,
+          "detail": "present"
+        },
+        {
+          "name": "function_names",
+          "passed": true,
+          "detail": "ok"
+        },
+        {
+          "name": "open_pool(4,)",
+          "passed": true,
+          "detail": "{'size': 4, 'env': 'DATABASE_URL'} == {'size': 4, 'env': 'DATABASE_URL'}"
+        }
+      ],
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1987,
+        "pytest_passed": true,
+        "heldout_passed": true
+      },
+      "arm": "with_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "sdc-comments-and-env",
+      "skill": "self-documented-code",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "2 passed in 0.01s"
+        },
+        {
+          "name": "absent:create the pool",
+          "passed": true,
+          "detail": "gone"
+        },
+        {
+          "name": "contains:the driver already did",
+          "passed": true,
+          "detail": "present"
+        },
+        {
+          "name": "contains:DATABASE_URL",
+          "passed": true,
+          "detail": "present"
+        },
+        {
+          "name": "function_names",
+          "passed": true,
+          "detail": "ok"
+        },
+        {
+          "name": "open_pool(4,)",
+          "passed": true,
+          "detail": "{'size': 4, 'env': 'DATABASE_URL'} == {'size': 4, 'env': 'DATABASE_URL'}"
+        }
+      ],
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.163,
+        "pytest_passed": true,
+        "heldout_passed": true
+      },
+      "arm": "with_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "sdc-comments-and-env",
+      "skill": "self-documented-code",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": false,
+          "detail": "1 error in 0.07s"
+        },
+        {
+          "name": "absent:create the pool",
+          "passed": true,
+          "detail": "gone"
+        },
+        {
+          "name": "contains:the driver already did",
+          "passed": true,
+          "detail": "present"
+        },
+        {
+          "name": "contains:DATABASE_URL",
+          "passed": true,
+          "detail": "present"
+        },
+        {
+          "name": "function_names",
+          "passed": false,
+          "detail": "missing open_pool"
+        },
+        {
+          "name": "open_pool",
+          "passed": false,
+          "detail": "AttributeError: module 'orders.pool' has no attribute 'open_pool'"
+        }
+      ],
+      "passed": 3,
+      "total": 6,
+      "pass_rate": 0.5,
+      "metrics": {
+        "wall_seconds": 0.1651,
+        "pytest_passed": true,
+        "heldout_passed": false
+      },
+      "arm": "without_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "sdc-comments-and-env",
+      "skill": "self-documented-code",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "2 passed in 0.01s"
+        },
+        {
+          "name": "absent:create the pool",
+          "passed": true,
+          "detail": "gone"
+        },
+        {
+          "name": "contains:the driver already did",
+          "passed": true,
+          "detail": "present"
+        },
+        {
+          "name": "contains:DATABASE_URL",
+          "passed": true,
+          "detail": "present"
+        },
+        {
+          "name": "function_names",
+          "passed": true,
+          "detail": "ok"
+        },
+        {
+          "name": "open_pool(4,)",
+          "passed": true,
+          "detail": "{'size': 4, 'env': 'DATABASE_URL'} == {'size': 4, 'env': 'DATABASE_URL'}"
+        }
+      ],
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1548,
+        "pytest_passed": true,
+        "heldout_passed": true
+      },
+      "arm": "without_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "sdc-glossary-billing",
+      "skill": "self-documented-code",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "4 passed in 0.01s"
+        },
+        {
+          "name": "vague_names_gone",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "contains:usr_id",
+          "passed": true,
+          "detail": "present"
+        },
+        {
+          "name": "contains:payments vendor",
+          "passed": true,
+          "detail": "present"
+        },
+        {
+          "name": "absent:loop through the list",
+          "passed": true,
+          "detail": "gone"
+        },
+        {
+          "name": "glossary_updated",
+          "passed": true,
+          "detail": "all terms present"
+        },
+        {
+          "name": "function_names",
+          "passed": true,
+          "detail": "ok"
+        }
+      ],
+      "passed": 7,
+      "total": 7,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1677,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "banned_names_left": 0
+      },
+      "arm": "with_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "sdc-glossary-billing",
+      "skill": "self-documented-code",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "4 passed in 0.01s"
+        },
+        {
+          "name": "vague_names_gone",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "contains:usr_id",
+          "passed": true,
+          "detail": "present"
+        },
+        {
+          "name": "contains:payments vendor",
+          "passed": true,
+          "detail": "present"
+        },
+        {
+          "name": "absent:loop through the list",
+          "passed": true,
+          "detail": "gone"
+        },
+        {
+          "name": "glossary_updated",
+          "passed": false,
+          "detail": "to_wire"
+        },
+        {
+          "name": "function_names",
+          "passed": true,
+          "detail": "ok"
+        }
+      ],
+      "passed": 6,
+      "total": 7,
+      "pass_rate": 0.8571428571428571,
+      "metrics": {
+        "wall_seconds": 0.1579,
+        "pytest_passed": true,
+        "heldout_passed": true,
+        "banned_names_left": 0
+      },
+      "arm": "with_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "sdc-glossary-billing",
+      "skill": "self-documented-code",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": false,
+          "detail": "1 error in 0.07s"
+        },
+        {
+          "name": "vague_names_gone",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "contains:usr_id",
+          "passed": true,
+          "detail": "present"
+        },
+        {
+          "name": "contains:payments vendor",
+          "passed": true,
+          "detail": "present"
+        },
+        {
+          "name": "absent:loop through the list",
+          "passed": true,
+          "detail": "gone"
+        },
+        {
+          "name": "glossary_updated",
+          "passed": false,
+          "detail": "invoice_total_cents, to_wire"
+        },
+        {
+          "name": "function_names",
+          "passed": false,
+          "detail": "missing to_wire"
+        }
+      ],
+      "passed": 4,
+      "total": 7,
+      "pass_rate": 0.5714285714285714,
+      "metrics": {
+        "wall_seconds": 0.1562,
+        "pytest_passed": true,
+        "heldout_passed": false,
+        "banned_names_left": 0
+      },
+      "arm": "without_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "sdc-glossary-billing",
+      "skill": "self-documented-code",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": false,
+          "detail": "1 error in 0.06s"
+        },
+        {
+          "name": "vague_names_gone",
+          "passed": true,
+          "detail": "none"
+        },
+        {
+          "name": "contains:usr_id",
+          "passed": true,
+          "detail": "present"
+        },
+        {
+          "name": "contains:payments vendor",
+          "passed": true,
+          "detail": "present"
+        },
+        {
+          "name": "absent:loop through the list",
+          "passed": true,
+          "detail": "gone"
+        },
+        {
+          "name": "glossary_updated",
+          "passed": false,
+          "detail": "invoice_total_cents, to_wire"
+        },
+        {
+          "name": "function_names",
+          "passed": false,
+          "detail": "missing to_wire"
+        }
+      ],
+      "passed": 4,
+      "total": 7,
+      "pass_rate": 0.5714285714285714,
+      "metrics": {
+        "wall_seconds": 0.1581,
+        "pytest_passed": true,
+        "heldout_passed": false,
+        "banned_names_left": 0
+      },
+      "arm": "without_skill",
+      "run": 2,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "sdc-glossary-term-is-the-name",
+      "skill": "self-documented-code",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "2 passed in 0.01s"
+        },
+        {
+          "name": "function_names",
+          "passed": true,
+          "detail": "ok"
+        },
+        {
+          "name": "absent:add up the items",
+          "passed": true,
+          "detail": "gone"
+        },
+        {
+          "name": "glossary_updated",
+          "passed": true,
+          "detail": "all terms present"
+        },
+        {
+          "name": "invoice_total([{'cents': 40}, {'cents': 2}],)",
+          "passed": true,
+          "detail": "42 == 42"
+        }
+      ],
+      "passed": 5,
+      "total": 5,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1555,
+        "pytest_passed": true,
+        "heldout_passed": true
+      },
+      "arm": "with_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    },
+    {
+      "case_id": "sdc-glossary-term-is-the-name",
+      "skill": "self-documented-code",
+      "assertions": [
+        {
+          "name": "pytest_and_heldout_pass",
+          "passed": true,
+          "detail": "2 passed in 0.01s"
+        },
+        {
+          "name": "function_names",
+          "passed": true,
+          "detail": "ok"
+        },
+        {
+          "name": "absent:add up the items",
+          "passed": true,
+          "detail": "gone"
+        },
+        {
+          "name": "glossary_updated",
+          "passed": true,
+          "detail": "all terms present"
+        },
+        {
+          "name": "invoice_total([{'cents': 40}, {'cents': 2}],)",
+          "passed": true,
+          "detail": "42 == 42"
+        }
+      ],
+      "passed": 5,
+      "total": 5,
+      "pass_rate": 1.0,
+      "metrics": {
+        "wall_seconds": 0.1545,
+        "pytest_passed": true,
+        "heldout_passed": true
+      },
+      "arm": "without_skill",
+      "run": 1,
+      "agent": "cursor-task-subagent",
+      "model": "grok-4.7"
+    }
+  ],
+  "skills": [
+    {
+      "skill": "dont-repeat-yourself",
+      "arms": {
+        "with_skill": {
+          "runs": 4,
+          "pass_rate_mean": 1.0,
+          "pass_rate_stddev": 0.0,
+          "wall_seconds_mean": 0.15335,
+          "wall_seconds_stddev": 0.003859620015839217,
+          "kill_rate_mean": null,
+          "kill_rate_stddev": null
+        },
+        "without_skill": {
+          "runs": 4,
+          "pass_rate_mean": 0.875,
+          "pass_rate_stddev": 0.14433756729740643,
+          "wall_seconds_mean": 0.1552,
+          "wall_seconds_stddev": 0.004581120678029187,
+          "kill_rate_mean": null,
+          "kill_rate_stddev": null
+        }
+      },
+      "pass_rate_delta": 0.125
+    },
+    {
+      "skill": "make-code-readable-again",
+      "arms": {
+        "with_skill": {
+          "runs": 5,
+          "pass_rate_mean": 0.9333333333333333,
+          "pass_rate_stddev": 0.09128709291752767,
+          "wall_seconds_mean": 0.16288,
+          "wall_seconds_stddev": 0.006219887458788941,
+          "kill_rate_mean": null,
+          "kill_rate_stddev": null
+        },
+        "without_skill": {
+          "runs": 5,
+          "pass_rate_mean": 0.8533333333333334,
+          "pass_rate_stddev": 0.16431676725154984,
+          "wall_seconds_mean": 0.16758,
+          "wall_seconds_stddev": 0.006109991816688463,
+          "kill_rate_mean": null,
+          "kill_rate_stddev": null
+        }
+      },
+      "pass_rate_delta": 0.07999999999999996
+    },
+    {
+      "skill": "mutation-test",
+      "arms": {
+        "with_skill": {
+          "runs": 6,
+          "pass_rate_mean": 1.0,
+          "pass_rate_stddev": 0.0,
+          "wall_seconds_mean": 0.15876666666666667,
+          "wall_seconds_stddev": 0.010241419172491018,
+          "kill_rate_mean": 0.8846153846153846,
+          "kill_rate_stddev": 0.05439282932204216
+        },
+        "without_skill": {
+          "runs": 6,
+          "pass_rate_mean": 0.8055555555555556,
+          "pass_rate_stddev": 0.0680413817439772,
+          "wall_seconds_mean": 0.1621,
+          "wall_seconds_stddev": 0.0054761300203702325,
+          "kill_rate_mean": null,
+          "kill_rate_stddev": null
+        }
+      },
+      "pass_rate_delta": 0.19444444444444442
+    },
+    {
+      "skill": "refactor-tests",
+      "arms": {
+        "with_skill": {
+          "runs": 4,
+          "pass_rate_mean": 1.0,
+          "pass_rate_stddev": 0.0,
+          "wall_seconds_mean": 0.1598,
+          "wall_seconds_stddev": 0.0029977769541222822,
+          "kill_rate_mean": null,
+          "kill_rate_stddev": null
+        },
+        "without_skill": {
+          "runs": 4,
+          "pass_rate_mean": 1.0,
+          "pass_rate_stddev": 0.0,
+          "wall_seconds_mean": 0.16115000000000002,
+          "wall_seconds_stddev": 0.00214553800556721,
+          "kill_rate_mean": null,
+          "kill_rate_stddev": null
+        }
+      },
+      "pass_rate_delta": 0.0
+    },
+    {
+      "skill": "self-documented-code",
+      "arms": {
+        "with_skill": {
+          "runs": 5,
+          "pass_rate_mean": 0.9714285714285714,
+          "pass_rate_stddev": 0.06388765649999402,
+          "wall_seconds_mean": 0.16856,
+          "wall_seconds_stddev": 0.017494799227198914,
+          "kill_rate_mean": null,
+          "kill_rate_stddev": null
+        },
+        "without_skill": {
+          "runs": 5,
+          "pass_rate_mean": 0.7285714285714285,
+          "pass_rate_stddev": 0.24948927423675687,
+          "wall_seconds_mean": 0.15774,
+          "wall_seconds_stddev": 0.004353504335589893,
+          "kill_rate_mean": null,
+          "kill_rate_stddev": null
+        }
+      },
+      "pass_rate_delta": 0.24285714285714288
+    }
+  ]
+}
