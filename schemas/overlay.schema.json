@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/FellipeGiulianoDuarte/pytest-skills/blob/main/schemas/overlay.schema.json",
+  "title": "pytest-skills overlay",
+  "description": "Project-local settings read by every pytest-skills skill. All keys are optional.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "commands": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "checks": {"type": "string"},
+        "tests": {"type": "string", "description": "May include {file}, {node}, and {path}."},
+        "suite": {"type": "string"},
+        "format": {"type": "string"},
+        "shuffle": {"type": "string"},
+        "one_at_a_time": {"type": "string"}
+      }
+    },
+    "glossary": {"type": "string"},
+    "never_rename": {"type": "array", "items": {"type": "string"}},
+    "rename_follow_ups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["when", "do"],
+        "additionalProperties": false,
+        "properties": {
+          "when": {"type": "string"},
+          "do": {"type": "string"}
+        }
+      }
+    },
+    "comments": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "keep_only_why": {"type": "boolean"},
+        "rewritten_prefix": {"type": ["string", "null"]},
+        "after_delete": {"type": ["string", "null"]}
+      }
+    },
+    "dry": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "exemption_lists": {"type": "array", "items": {"type": "string"}},
+        "max_complexity": {"type": ["integer", "null"]},
+        "shared_helper_tests": {"type": "string"},
+        "forbidden_test_kinds": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "tests": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "runner": {"type": "string"},
+        "source_paths": {"type": "array", "items": {"type": "string"}},
+        "test_paths": {"type": "array", "items": {"type": "string"}},
+        "db_fixture": {"type": ["string", "null"]},
+        "db_notes": {"type": ["string", "null"]},
+        "durations_flag": {"type": "string"},
+        "speed_budgets_ms": {
+          "type": "object",
+          "additionalProperties": {"type": "number"}
+        },
+        "suite_cpu_increase_max": {"type": "number"},
+        "browser": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "docs": {"type": ["string", "null"]},
+            "command": {"type": ["string", "null"]},
+            "mutate_command": {"type": ["string", "null"]},
+            "notes": {"type": ["string", "null"]}
+          }
+        }
+      }
+    },
+    "mutation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tool": {"type": "string"},
+        "source_paths": {"type": "array", "items": {"type": "string"}},
+        "dev_dependency": {"type": ["string", "null"]},
+        "run": {"type": "string"},
+        "results": {"type": "string"}
+      }
+    }
+  }
+}

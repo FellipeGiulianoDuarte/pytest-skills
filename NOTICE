@@ -1,0 +1,17 @@
+pytest-skills
+Copyright (c) 2026 Fellipe Duarte
+
+This project adapts agent skills from:
+https://github.com/marekkirejczyk/skills
+Copyright (c) 2026 Marek Kirejczyk
+
+Licensed under the MIT License. See the LICENSE file.
+
+The original MIT copyright and permission notice are kept in LICENSE.
+Fellipe Duarte's copyright covers the pytest adaptations: the pytest test-type
+rules, the speed scripts, the mutation skill, the project overlay, and the
+evaluation harness.
+
+Where a workflow or a rule is taken from an upstream skill, the file says
+"Adapted from" and links to that repository. TypeScript and Vitest skills
+remain upstream. This repository is not affiliated with Marek Kirejczyk.

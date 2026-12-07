@@ -1,0 +1,23 @@
+[project]
+name = "pytest-skills"
+version = "0.1.0"
+description = "Agent skills that refactor pytest suites, names, and duplication, and that run scoped mutation testing."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Fellipe Duarte" }]
+
+[tool.ruff]
+line-length = 140
+target-version = "py311"
+src = ["scripts", "skills", "tests", "evals"]
+extend-exclude = ["evals/fixtures", "evals/results", "evals/work"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+# Skill scripts are loaded by path, not as a package.
+ignore = ["E402"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
