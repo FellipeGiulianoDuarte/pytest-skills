@@ -1,0 +1,17 @@
+{
+  "name": "fellipe-duarte",
+  "owner": {
+    "name": "Fellipe Duarte",
+    "url": "https://github.com/FellipeGiulianoDuarte"
+  },
+  "description": "Pytest agent skills, as an installable Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "pytest-skills",
+      "source": "./",
+      "description": "refactor-tests rewrites pytest tests to written rules and speed budgets. self-documented-code renames a scope and updates the glossary. dont-repeat-yourself extracts duplicated concepts. mutation-test runs mutmut on one module. make-code-readable-again runs the readability skills in rounds.",
+      "category": "productivity",
+      "keywords": ["pytest", "testing", "refactoring", "naming", "duplication", "mutation", "readability"]
+    }
+  ]
+}

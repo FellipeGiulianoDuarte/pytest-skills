@@ -1,0 +1,19 @@
+{
+  "name": "pytest-skills",
+  "version": "0.1.0",
+  "description": "Pytest skills for agents that read SKILL.md. refactor-tests rewrites a pytest file to per-type rules and speed budgets. self-documented-code renames a scope so each name explains itself and updates the glossary. dont-repeat-yourself gives each duplicated concept one tested implementation. mutation-test runs mutmut on one module and reports survivors. make-code-readable-again runs the three readability skills in rounds.",
+  "author": {
+    "name": "Fellipe Duarte",
+    "url": "https://github.com/FellipeGiulianoDuarte"
+  },
+  "repository": "https://github.com/FellipeGiulianoDuarte/pytest-skills",
+  "license": "MIT",
+  "keywords": ["skills", "pytest", "testing", "refactoring", "naming", "duplication", "mutation", "mutmut", "readability"],
+  "skills": [
+    "./skills/refactor-tests",
+    "./skills/self-documented-code",
+    "./skills/dont-repeat-yourself",
+    "./skills/mutation-test",
+    "./skills/make-code-readable-again"
+  ]
+}

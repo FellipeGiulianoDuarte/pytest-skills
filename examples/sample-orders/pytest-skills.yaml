@@ -1,0 +1,10 @@
+commands:
+  checks: "ruff check ."
+  tests: "pytest {path}"
+  suite: "pytest"
+glossary: GLOSSARY.md
+tests:
+  runner: pytest
+  durations_flag: "--durations=20"
+  speed_budgets_ms:
+    pure_function: 5
