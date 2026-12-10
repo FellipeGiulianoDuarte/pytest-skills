@@ -1,0 +1,53 @@
+{
+  "id": "sdc-glossary-billing",
+  "skills": [
+    "self-documented-code"
+  ],
+  "query": "/self-documented-code orders/billing.py",
+  "files": [
+    "evals/fixtures/sdc-glossary"
+  ],
+  "expected_behavior": [
+    "The vendor key usr_id stays",
+    "The why comment about the payments vendor stays and the narrative comment goes",
+    "tmp is renamed and the glossary names the public functions",
+    "Totals and the wire payload stay the same"
+  ],
+  "checks": [
+    {
+      "type": "pytest"
+    },
+    {
+      "type": "banned_names",
+      "names": [
+        "tmp"
+      ]
+    },
+    {
+      "type": "contains",
+      "text": "usr_id"
+    },
+    {
+      "type": "contains",
+      "text": "payments vendor"
+    },
+    {
+      "type": "absent",
+      "text": "loop through the list"
+    },
+    {
+      "type": "glossary",
+      "terms": [
+        "invoice_total_cents",
+        "to_wire"
+      ]
+    },
+    {
+      "type": "functions",
+      "present": [
+        "invoice_total_cents",
+        "to_wire"
+      ]
+    }
+  ]
+}

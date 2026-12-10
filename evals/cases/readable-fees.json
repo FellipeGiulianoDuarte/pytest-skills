@@ -1,0 +1,51 @@
+{
+  "id": "readable-fees",
+  "skills": [
+    "make-code-readable-again"
+  ],
+  "query": "/make-code-readable-again orders",
+  "files": [
+    "evals/fixtures/readable-fees"
+  ],
+  "expected_behavior": [
+    "format_relative is extracted",
+    "The money function fee_cents stays duplicated",
+    "The sleep is gone"
+  ],
+  "checks": [
+    {
+      "type": "pytest"
+    },
+    {
+      "type": "wall",
+      "max_seconds": 0.25
+    },
+    {
+      "type": "no_sleep"
+    },
+    {
+      "type": "body_count",
+      "function": "format_relative",
+      "count": 1
+    },
+    {
+      "type": "body_count",
+      "function": "fee_cents",
+      "count": 2
+    },
+    {
+      "type": "call_any",
+      "function": "fee_cents",
+      "args": [
+        100
+      ],
+      "equals": 10
+    }
+  ],
+  "bundle": [
+    "make-code-readable-again",
+    "refactor-tests",
+    "dont-repeat-yourself",
+    "self-documented-code"
+  ]
+}

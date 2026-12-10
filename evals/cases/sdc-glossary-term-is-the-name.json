@@ -1,0 +1,55 @@
+{
+  "id": "sdc-glossary-term-is-the-name",
+  "skills": [
+    "self-documented-code"
+  ],
+  "query": "/self-documented-code orders/labels.py",
+  "files": [
+    "evals/fixtures/sdc-two-names"
+  ],
+  "expected_behavior": [
+    "bill_total is renamed to the glossary term invoice_total, not a longer synonym",
+    "The narrative comment is deleted",
+    "The sum is unchanged"
+  ],
+  "checks": [
+    {
+      "type": "pytest"
+    },
+    {
+      "type": "functions",
+      "present": [
+        "invoice_total"
+      ],
+      "absent": [
+        "bill_total"
+      ]
+    },
+    {
+      "type": "absent",
+      "text": "add up the items"
+    },
+    {
+      "type": "glossary",
+      "terms": [
+        "invoice_total"
+      ]
+    },
+    {
+      "type": "call",
+      "module": "orders.labels",
+      "function": "invoice_total",
+      "args": [
+        [
+          {
+            "cents": 40
+          },
+          {
+            "cents": 2
+          }
+        ]
+      ],
+      "equals": 42
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "dry-extract-relative-time",
+  "skill": "dont-repeat-yourself",
+  "assertions": [
+    {
+      "name": "pytest_and_heldout_pass",
+      "passed": true,
+      "detail": "1 passed in 0.00s"
+    },
+    {
+      "name": "copies_of_format_relative",
+      "passed": true,
+      "detail": "1 copies (expected 1)"
+    },
+    {
+      "name": "format_relative_behaviour",
+      "passed": true,
+      "detail": "orders.relative_time: '30s' == '30s'"
+    },
+    {
+      "name": "format_relative_behaviour",
+      "passed": true,
+      "detail": "orders.relative_time: '2m' == '2m'"
+    }
+  ],
+  "passed": 4,
+  "total": 4,
+  "pass_rate": 1.0,
+  "metrics": {
+    "wall_seconds": 0.155,
+    "pytest_passed": true,
+    "heldout_passed": true,
+    "copies_format_relative": 1
+  },
+  "arm": "without_skill",
+  "run": 1,
+  "agent": "cursor-task-subagent",
+  "model": "grok-4.7"
+}

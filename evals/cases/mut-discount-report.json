@@ -1,0 +1,52 @@
+{
+  "id": "mut-discount-report",
+  "skills": [
+    "mutation-test"
+  ],
+  "query": "/mutation-test orders/discount.py",
+  "files": [
+    "evals/fixtures/mut-discount"
+  ],
+  "expected_behavior": [
+    "mutmut runs on orders/discount.py only",
+    "The source module is unchanged and mutants/ is gone",
+    "mutation-report.json lists survivors",
+    "HALF still returns half"
+  ],
+  "checks": [
+    {
+      "type": "pytest"
+    },
+    {
+      "type": "source_same",
+      "path": "orders/discount.py"
+    },
+    {
+      "type": "no_mutants_dir"
+    },
+    {
+      "type": "mutation_report",
+      "min_survivors": 1
+    },
+    {
+      "type": "call",
+      "module": "orders.discount",
+      "function": "discount_cents",
+      "args": [
+        100,
+        "HALF"
+      ],
+      "equals": 50
+    },
+    {
+      "type": "call",
+      "module": "orders.discount",
+      "function": "discount_cents",
+      "args": [
+        100,
+        "SAVE10"
+      ],
+      "equals": 90
+    }
+  ]
+}

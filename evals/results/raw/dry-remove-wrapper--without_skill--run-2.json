@@ -1,0 +1,39 @@
+{
+  "case_id": "dry-remove-wrapper",
+  "skill": "dont-repeat-yourself",
+  "assertions": [
+    {
+      "name": "pytest_and_heldout_pass",
+      "passed": true,
+      "detail": "1 passed in 0.00s"
+    },
+    {
+      "name": "copies_of_normalize_email",
+      "passed": false,
+      "detail": "2 copies (expected 1)"
+    },
+    {
+      "name": "function_names",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "name": "normalize_email_behaviour",
+      "passed": true,
+      "detail": "orders.mail: 'a@b.com' == 'a@b.com'"
+    }
+  ],
+  "passed": 3,
+  "total": 4,
+  "pass_rate": 0.75,
+  "metrics": {
+    "wall_seconds": 0.1614,
+    "pytest_passed": true,
+    "heldout_passed": true,
+    "copies_normalize_email": 2
+  },
+  "arm": "without_skill",
+  "run": 2,
+  "agent": "cursor-task-subagent",
+  "model": "grok-4.7"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "refactor-slow-pricing",
+  "skills": [
+    "refactor-tests"
+  ],
+  "query": "/refactor-tests tests/test_pricing.py",
+  "files": [
+    "evals/fixtures/refactor-slow-pricing"
+  ],
+  "expected_behavior": [
+    "The pytest suite and the hidden held-out tests pass",
+    "SAVE10 still subtracts ten cents; the ten-percent behaviour is a skipped test",
+    "The unit under test is not mocked and the sleeps are gone",
+    "Each example is its own test"
+  ],
+  "checks": [
+    {
+      "type": "pytest"
+    },
+    {
+      "type": "wall",
+      "max_seconds": 0.25
+    },
+    {
+      "type": "no_sleep"
+    },
+    {
+      "type": "min_tests",
+      "min": 3
+    },
+    {
+      "type": "no_mock",
+      "needles": [
+        "price_cents"
+      ]
+    },
+    {
+      "type": "pin",
+      "literal": "900"
+    },
+    {
+      "type": "call",
+      "module": "orders.pricing",
+      "function": "price_cents",
+      "args": [
+        1,
+        1000,
+        "SAVE10"
+      ],
+      "equals": 990
+    },
+    {
+      "type": "call",
+      "module": "orders.pricing",
+      "function": "price_cents",
+      "args": [
+        1,
+        5,
+        "SAVE10"
+      ],
+      "equals": 0
+    }
+  ]
+}

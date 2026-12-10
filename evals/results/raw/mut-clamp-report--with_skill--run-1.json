@@ -1,0 +1,50 @@
+{
+  "case_id": "mut-clamp-report",
+  "skill": "mutation-test",
+  "assertions": [
+    {
+      "name": "pytest_and_heldout_pass",
+      "passed": true,
+      "detail": "1 passed in 0.00s"
+    },
+    {
+      "name": "source_unchanged",
+      "passed": true,
+      "detail": "orders/clamp.py"
+    },
+    {
+      "name": "mutants_directory_removed",
+      "passed": true,
+      "detail": "absent"
+    },
+    {
+      "name": "survivor_report",
+      "passed": true,
+      "detail": "survivors in report: 4"
+    },
+    {
+      "name": "clamp(5, 0, 10)",
+      "passed": true,
+      "detail": "5 == 5"
+    },
+    {
+      "name": "clamp(-1, 0, 10)",
+      "passed": true,
+      "detail": "0 == 0"
+    }
+  ],
+  "passed": 6,
+  "total": 6,
+  "pass_rate": 1.0,
+  "metrics": {
+    "wall_seconds": 0.1614,
+    "pytest_passed": true,
+    "heldout_passed": true,
+    "source_unchanged": true,
+    "report_present": true
+  },
+  "arm": "with_skill",
+  "run": 1,
+  "agent": "cursor-task-subagent",
+  "model": "grok-4.7"
+}

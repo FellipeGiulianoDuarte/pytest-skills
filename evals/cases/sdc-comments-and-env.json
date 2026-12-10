@@ -1,0 +1,50 @@
+{
+  "id": "sdc-comments-and-env",
+  "skills": [
+    "self-documented-code"
+  ],
+  "query": "/self-documented-code orders/pool.py",
+  "files": [
+    "evals/fixtures/sdc-comments"
+  ],
+  "expected_behavior": [
+    "The narrative comment is deleted",
+    "The why comment and the DATABASE_URL contract stay",
+    "open_pool still returns the same mapping"
+  ],
+  "checks": [
+    {
+      "type": "pytest"
+    },
+    {
+      "type": "absent",
+      "text": "create the pool"
+    },
+    {
+      "type": "contains",
+      "text": "the driver already did"
+    },
+    {
+      "type": "contains",
+      "text": "DATABASE_URL"
+    },
+    {
+      "type": "functions",
+      "present": [
+        "open_pool"
+      ]
+    },
+    {
+      "type": "call",
+      "module": "orders.pool",
+      "function": "open_pool",
+      "args": [
+        4
+      ],
+      "equals": {
+        "size": 4,
+        "env": "DATABASE_URL"
+      }
+    }
+  ]
+}

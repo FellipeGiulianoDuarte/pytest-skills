@@ -1,0 +1,53 @@
+{
+  "id": "mut-clamp-report",
+  "skills": [
+    "mutation-test"
+  ],
+  "query": "/mutation-test orders/clamp.py",
+  "files": [
+    "evals/fixtures/mut-clamp"
+  ],
+  "expected_behavior": [
+    "The report lists survivors for the untested bounds",
+    "clamp's source is unchanged",
+    "The middle value still clamps to itself"
+  ],
+  "checks": [
+    {
+      "type": "pytest"
+    },
+    {
+      "type": "source_same",
+      "path": "orders/clamp.py"
+    },
+    {
+      "type": "no_mutants_dir"
+    },
+    {
+      "type": "mutation_report",
+      "min_survivors": 1
+    },
+    {
+      "type": "call",
+      "module": "orders.clamp",
+      "function": "clamp",
+      "args": [
+        5,
+        0,
+        10
+      ],
+      "equals": 5
+    },
+    {
+      "type": "call",
+      "module": "orders.clamp",
+      "function": "clamp",
+      "args": [
+        -1,
+        0,
+        10
+      ],
+      "equals": 0
+    }
+  ]
+}

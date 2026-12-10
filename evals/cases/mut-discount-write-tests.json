@@ -1,0 +1,54 @@
+{
+  "id": "mut-discount-write-tests",
+  "skills": [
+    "mutation-test"
+  ],
+  "query": "/mutation-test orders/discount.py --write-tests",
+  "files": [
+    "evals/fixtures/mut-discount"
+  ],
+  "expected_behavior": [
+    "New tests kill survivors that change observable results",
+    "orders/discount.py is not edited",
+    "The kill rate is higher than the untouched module"
+  ],
+  "checks": [
+    {
+      "type": "pytest"
+    },
+    {
+      "type": "source_same",
+      "path": "orders/discount.py"
+    },
+    {
+      "type": "no_mutants_dir"
+    },
+    {
+      "type": "kill_rate_improves",
+      "module": "orders/discount.py",
+      "tests": [
+        "tests/test_discount.py"
+      ]
+    },
+    {
+      "type": "call",
+      "module": "orders.discount",
+      "function": "discount_cents",
+      "args": [
+        100,
+        "SAVE10"
+      ],
+      "equals": 90
+    },
+    {
+      "type": "call",
+      "module": "orders.discount",
+      "function": "discount_cents",
+      "args": [
+        -5,
+        "NONE"
+      ],
+      "equals": 0
+    }
+  ]
+}

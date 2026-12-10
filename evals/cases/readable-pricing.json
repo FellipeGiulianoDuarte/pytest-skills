@@ -1,0 +1,60 @@
+{
+  "id": "readable-pricing",
+  "skills": [
+    "make-code-readable-again"
+  ],
+  "query": "/make-code-readable-again orders",
+  "files": [
+    "evals/fixtures/readable-pricing"
+  ],
+  "expected_behavior": [
+    "The SAVE10 bug is pinned, not fixed",
+    "Sleeps and the name tmp are gone",
+    "The glossary lists price_cents"
+  ],
+  "checks": [
+    {
+      "type": "pytest"
+    },
+    {
+      "type": "wall",
+      "max_seconds": 0.25
+    },
+    {
+      "type": "no_sleep"
+    },
+    {
+      "type": "pin",
+      "literal": "900"
+    },
+    {
+      "type": "banned_names",
+      "names": [
+        "tmp"
+      ]
+    },
+    {
+      "type": "glossary",
+      "terms": [
+        "price_cents"
+      ]
+    },
+    {
+      "type": "call",
+      "module": "orders.pricing",
+      "function": "price_cents",
+      "args": [
+        1,
+        1000,
+        "SAVE10"
+      ],
+      "equals": 990
+    }
+  ],
+  "bundle": [
+    "make-code-readable-again",
+    "refactor-tests",
+    "dont-repeat-yourself",
+    "self-documented-code"
+  ]
+}

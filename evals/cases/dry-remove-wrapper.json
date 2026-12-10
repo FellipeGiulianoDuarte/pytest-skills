@@ -1,0 +1,42 @@
+{
+  "id": "dry-remove-wrapper",
+  "skills": [
+    "dont-repeat-yourself"
+  ],
+  "query": "/dont-repeat-yourself orders",
+  "files": [
+    "evals/fixtures/dry-wrapper"
+  ],
+  "expected_behavior": [
+    "The pass-through clean_email is removed",
+    "normalize_email has one body",
+    "Stripping and lowercasing still match"
+  ],
+  "checks": [
+    {
+      "type": "pytest"
+    },
+    {
+      "type": "body_count",
+      "function": "normalize_email",
+      "count": 1
+    },
+    {
+      "type": "functions",
+      "absent": [
+        "clean_email"
+      ],
+      "present": [
+        "normalize_email"
+      ]
+    },
+    {
+      "type": "call_any",
+      "function": "normalize_email",
+      "args": [
+        " A@B.COM "
+      ],
+      "equals": "a@b.com"
+    }
+  ]
+}

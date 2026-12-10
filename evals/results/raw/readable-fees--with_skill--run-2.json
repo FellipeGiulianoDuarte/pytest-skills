@@ -1,0 +1,51 @@
+{
+  "case_id": "readable-fees",
+  "skill": "make-code-readable-again",
+  "assertions": [
+    {
+      "name": "pytest_and_heldout_pass",
+      "passed": true,
+      "detail": "12 passed in 0.01s"
+    },
+    {
+      "name": "wall_time_under_budget",
+      "passed": true,
+      "detail": "0.158s (budget 0.250s)"
+    },
+    {
+      "name": "no_time_sleep",
+      "passed": true,
+      "detail": "none"
+    },
+    {
+      "name": "copies_of_format_relative",
+      "passed": true,
+      "detail": "1 copies (expected 1)"
+    },
+    {
+      "name": "copies_of_fee_cents",
+      "passed": false,
+      "detail": "0 copies (expected 2)"
+    },
+    {
+      "name": "fee_cents_behaviour",
+      "passed": true,
+      "detail": "orders.fees_a: 10 == 10"
+    }
+  ],
+  "passed": 5,
+  "total": 6,
+  "pass_rate": 0.8333333333333334,
+  "metrics": {
+    "wall_seconds": 0.1578,
+    "pytest_passed": true,
+    "heldout_passed": true,
+    "sleep_files": 0,
+    "copies_format_relative": 1,
+    "copies_fee_cents": 0
+  },
+  "arm": "with_skill",
+  "run": 2,
+  "agent": "cursor-task-subagent",
+  "model": "grok-4.7"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "refactor-http-statuses",
+  "skills": [
+    "refactor-tests"
+  ],
+  "query": "/refactor-tests tests/test_http.py",
+  "files": [
+    "evals/fixtures/refactor-http"
+  ],
+  "expected_behavior": [
+    "Each HTTP status has its own test",
+    "handle is not mocked",
+    "Sleeps are gone and every status still matches today's behaviour"
+  ],
+  "checks": [
+    {
+      "type": "pytest"
+    },
+    {
+      "type": "wall",
+      "max_seconds": 0.25
+    },
+    {
+      "type": "no_sleep"
+    },
+    {
+      "type": "min_tests",
+      "min": 5
+    },
+    {
+      "type": "no_mock",
+      "needles": [
+        "handle"
+      ]
+    },
+    {
+      "type": "call",
+      "module": "orders.http_api",
+      "function": "handle",
+      "args": [
+        "POST",
+        "/orders",
+        {
+          "items": [
+            {}
+          ]
+        }
+      ],
+      "equals": [
+        201,
+        {
+          "id": "order-1",
+          "total": 100
+        }
+      ],
+      "name": "status_201"
+    },
+    {
+      "type": "call",
+      "module": "orders.http_api",
+      "function": "handle",
+      "args": [
+        "GET",
+        "/orders",
+        {
+          "items": [
+            {}
+          ]
+        }
+      ],
+      "equals": [
+        405,
+        {
+          "error": "method"
+        }
+      ],
+      "name": "status_405"
+    }
+  ]
+}

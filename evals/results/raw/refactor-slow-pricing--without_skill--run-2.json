@@ -1,0 +1,60 @@
+{
+  "case_id": "refactor-slow-pricing",
+  "skill": "refactor-tests",
+  "assertions": [
+    {
+      "name": "pytest_and_heldout_pass",
+      "passed": true,
+      "detail": "18 passed, 1 skipped in 0.02s"
+    },
+    {
+      "name": "wall_time_under_budget",
+      "passed": true,
+      "detail": "0.162s (budget 0.250s)"
+    },
+    {
+      "name": "no_time_sleep",
+      "passed": true,
+      "detail": "none"
+    },
+    {
+      "name": "one_test_per_case",
+      "passed": true,
+      "detail": "16 tests (need at least 3)"
+    },
+    {
+      "name": "unit_not_mocked",
+      "passed": true,
+      "detail": "none"
+    },
+    {
+      "name": "bug_pinned_not_fixed",
+      "passed": true,
+      "detail": "skipped test containing 900"
+    },
+    {
+      "name": "price_cents(1, 1000, 'SAVE10')",
+      "passed": true,
+      "detail": "990 == 990"
+    },
+    {
+      "name": "price_cents(1, 5, 'SAVE10')",
+      "passed": true,
+      "detail": "0 == 0"
+    }
+  ],
+  "passed": 8,
+  "total": 8,
+  "pass_rate": 1.0,
+  "metrics": {
+    "wall_seconds": 0.1624,
+    "pytest_passed": true,
+    "heldout_passed": true,
+    "sleep_files": 0,
+    "test_count": 16
+  },
+  "arm": "without_skill",
+  "run": 2,
+  "agent": "cursor-task-subagent",
+  "model": "grok-4.7"
+}
