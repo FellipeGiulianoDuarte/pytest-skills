@@ -192,16 +192,22 @@ def render_markdown(payload: dict) -> str:
         "Delta is with_skill minus without_skill, so a positive pass-rate delta means the skill won.",
         "Wall time is the grader's pytest of the project tests, in seconds, and only cases that measure it contribute.",
         "Stddev is the sample standard deviation across runs. One run reports 0.",
+        "N is the number of independent runs pooled into that mean.",
         "",
-        "| Skill | With skill | Without skill | Delta | With wall (s) | Without wall (s) | With kill rate | Without kill rate |",
-        "| --- | --- | --- | --- | --- | --- | --- | --- |",
+        (
+            "| Skill | N with | N without | With skill | Without skill | Delta "
+            "| With wall (s) | Without wall (s) | With kill rate | Without kill rate |"
+        ),
+        "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
     for skill in payload["skills"]:
         with_arm = skill["arms"].get("with_skill", {})
         without_arm = skill["arms"].get("without_skill", {})
         lines.append(
-            "| {skill} | {w} ± {ws} | {o} ± {os} | {d} | {ww} ± {wws} | {ow} ± {ows} | {wk} | {ok} |".format(
+            "| {skill} | {nw} | {no} | {w} ± {ws} | {o} ± {os} | {d} | {ww} ± {wws} | {ow} ± {ows} | {wk} | {ok} |".format(
                 skill=skill["skill"],
+                nw=with_arm.get("runs", "—"),
+                no=without_arm.get("runs", "—"),
                 w=_fmt(with_arm.get("pass_rate_mean")),
                 ws=_fmt(with_arm.get("pass_rate_stddev")),
                 o=_fmt(without_arm.get("pass_rate_mean")),
@@ -224,7 +230,11 @@ def render_markdown(payload: dict) -> str:
             f"{row['passed']}/{row['total']} | {_fmt(row['metrics'].get('wall_seconds'))} | "
             f"{_fmt(row['metrics'].get('kill_rate'))} |"
         )
-    lines.append("")
+    notes = RESULTS_DIR / "notes.md"
+    if notes.is_file():
+        lines.extend(["", notes.read_text(encoding="utf-8").strip(), ""])
+    else:
+        lines.append("")
     return "\n".join(lines)
 
 

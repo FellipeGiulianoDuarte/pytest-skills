@@ -2,7 +2,7 @@
 
 Each skill has at least three cases under [cases/](cases/). A case is the eval shape from Anthropic's skill guide: a query, a fixture, and the behaviour that should hold. [fixtures/](fixtures/) are small pytest projects. `heldout/` is not copied into the agent workspace. The grader runs it afterwards.
 
-[graders.py](graders.py) scores an edited workspace with scripts: the suite passes, held-out behaviour still holds, a bug is pinned rather than fixed, wall time drops, duplicate bodies match the expected count, external names stay, the glossary is updated, mutmut's source is unchanged, and a `--write-tests` run raises the kill rate. There is no LLM rubric in the default grade.
+[graders.py](graders.py) scores an edited workspace with scripts: the suite passes, held-out behaviour still holds, a bug is pinned rather than fixed, wall time drops, duplicate bodies match the expected count, external names stay, the glossary is updated, mutmut's source is unchanged, and a `--write-tests` run raises the kill rate. Duplicate detection compares a normalized AST: parameter names are positional and docstrings are ignored, so renaming `amount` to `amount_cents` still counts as the same implementation. A logic edit does not. There is no LLM rubric in the default grade.
 
 [run_ab.py](run_ab.py) prepares a fresh copy and a prompt per arm. `with_skill` includes the skill files. `without_skill` gets the same user request and the same operational rules (edit only this directory, do not push). The harness does not answer either arm itself.
 

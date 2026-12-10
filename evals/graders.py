@@ -69,6 +69,54 @@ def _import_fresh(workspace: Path, dotted: str):
     return importlib.import_module(dotted)
 
 
+class _ParameterRenamer(ast.NodeTransformer):
+    """Rename parameters to _a0, _a1, ... so a rename is still the same body."""
+
+    def __init__(self, mapping: dict[str, str]):
+        self.mapping = mapping
+
+    def visit_arg(self, node: ast.arg) -> ast.arg:
+        if node.arg in self.mapping:
+            node.arg = self.mapping[node.arg]
+        return node
+
+    def visit_Name(self, node: ast.Name) -> ast.Name:
+        if node.id in self.mapping:
+            node.id = self.mapping[node.id]
+        return node
+
+
+def _normalize_function(node: ast.FunctionDef | ast.AsyncFunctionDef) -> ast.AST:
+    """Drop the name, decorators, and docstring, and give parameters positional names.
+
+    Two copies of a fee that differ only by ``amount`` versus ``amount_cents``
+    (and by a docstring) are the same implementation. A real logic edit is not.
+    """
+    cloned = ast.parse(ast.unparse(node)).body[0]
+    cloned.name = "_fn"
+    cloned.decorator_list = []
+    body = list(cloned.body)
+    if (
+        body
+        and isinstance(body[0], ast.Expr)
+        and isinstance(body[0].value, ast.Constant)
+        and isinstance(body[0].value.value, str)
+    ):
+        body = body[1:]
+    cloned.body = body or [ast.Pass()]
+    parameters = [
+        *cloned.args.posonlyargs,
+        *cloned.args.args,
+        *cloned.args.kwonlyargs,
+    ]
+    if cloned.args.vararg is not None:
+        parameters.append(cloned.args.vararg)
+    if cloned.args.kwarg is not None:
+        parameters.append(cloned.args.kwarg)
+    mapping = {parameter.arg: f"_a{index}" for index, parameter in enumerate(parameters)}
+    return _ParameterRenamer(mapping).visit(cloned)
+
+
 def _function_records(root: Path) -> list[tuple[str, str]]:
     records = []
     for path in _py_files(root, "orders"):
@@ -79,10 +127,8 @@ def _function_records(root: Path) -> list[tuple[str, str]]:
         for node in tree.body:
             if not isinstance(node, ast.FunctionDef | ast.AsyncFunctionDef):
                 continue
-            renamed = ast.parse(ast.unparse(node)).body[0]
-            renamed.name = "_fn"
-            renamed.decorator_list = []
-            digest = hashlib.sha256(ast.dump(renamed).encode()).hexdigest()
+            normalized = _normalize_function(node)
+            digest = hashlib.sha256(ast.dump(normalized).encode()).hexdigest()
             records.append((node.name, digest))
     return records
 
